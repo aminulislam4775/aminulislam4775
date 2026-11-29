@@ -1,16 +1,52 @@
-## Hi there 👋
 
-<!--
-**aminulislam4775/aminulislam4775** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mohammad Aminul Islam 👋
 
-Here are some ideas to get you started:
+### Digital Marketer | SaaS Founder | Technology Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm interested in building digital products, business solutions, SaaS platforms, and AI-powered automation systems.
+
+## 🚀 About Me
+
+- 💼 Digital Marketing Professional
+- 🚀 Building MyUnicraft & Biznexa
+- 💻 Learning Software Engineering
+- 🤖 Exploring AI & Automation
+- 🌍 Based in Bangladesh
+
+## 🛠️ Skills & Technologies
+
+- Digital Marketing & SEO
+- WordPress & WooCommerce
+- HTML, CSS & JavaScript
+- Git & GitHub
+- SaaS Product Development
+- AI Tools & Automation
+
+## 📌 My Projects
+
+### MyUnicraft
+E-commerce platform for physical products.
+
+Website: https://myunicraft.com/
+
+### MyUnicraft Digital
+Digital products and eBook business.
+
+Website: https://digital.myunicraft.com/
+
+### Biznexa
+AI-powered business management SaaS project.
+
+## 🎯 Current Goals
+
+- Improve Software Engineering skills
+- Build scalable SaaS products
+- Develop WordPress themes and plugins
+- Explore AI-powered business automation
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/aminulislam4775
+- Website: https://myunicraft.com/
