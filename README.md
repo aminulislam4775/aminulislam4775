@@ -1,17 +1,17 @@
 
 # Hi, I'm Mohammad Aminul Islam 👋
 
-### Digital Marketer | SaaS Founder | Technology Enthusiast
+### Digital Marketer | Software Development | Technology Enthusiast
 
 Welcome to my GitHub profile!
 
-I'm interested in building digital products, business solutions, SaaS platforms, and AI-powered automation systems.
+I'm interested in building digital products, business solutions, WEb Development, and AI-powered automation systems.
 
 ## 🚀 About Me
 
 - 💼 Digital Marketing Professional
 - 🚀 Building MyUnicraft & Biznexa
-- 💻 Learning Software Engineering
+- 💻 Learning Software Development
 - 🤖 Exploring AI & Automation
 - 🌍 Based in Bangladesh
 
@@ -41,7 +41,7 @@ AI-powered business management SaaS project.
 
 ## 🎯 Current Goals
 
-- Improve Software Engineering skills
+- Improve Website Development skills
 - Build scalable SaaS products
 - Develop WordPress themes and plugins
 - Explore AI-powered business automation
